@@ -1,0 +1,21 @@
+{
+  "name": "liqaa-private-review",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "@firebase/app": "^0.16.7",
+    "@firebase/auth": "^1.13.11",
+    "livekit-client": "2.25.0",
+    "react": "17.0.2",
+    "react-dom": "17.0.2"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "vite": "6.4.1"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "liqaa-calls",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-11-23",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "workers_dev": true,
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "LIQAA_ROOMS",
+        "class_name": "LiqaaRooms"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "LiqaaRooms"
+      ]
+    }
+  ],
+  "vars": {
+    "ALLOWED_ORIGIN": "https://liqaa-calls.web.app",
+    "OWNER_EMAIL": "owner@example.com",
+    "LIVEKIT_URL": "wss://YOUR_PROJECT.livekit.cloud",
+    "OWNER_UID": "YOUR_FIREBASE_OWNER_UID"
+  },
+  "observability": {
+    "enabled": false
+  }
+}
